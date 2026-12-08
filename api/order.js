@@ -378,7 +378,7 @@ module.exports = async function handler(req, res) {
         customer_name: (req.query.name || 'Customer').trim(),
         customer_email: (req.query.to || req.query.email || '').trim(),
         customer_phone: '',
-        product_id: 'dm-zwbwey8pii',
+        product_id: 'dm-511b6d90-b4b3-4418-a6ec-0197bafb8419',
         product_name: 'Samsung Galaxy A56 5G 256GB Dual Sim',
         product_price: 999,
         currency: 'ZAR',
